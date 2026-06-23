@@ -1,4 +1,4 @@
-# 📊 ScoreIQ — FICO-Style Credit Score Simulator
+#ScoreIQ — FICO-Style Credit Score Simulator
 
 > **Credit Analyst Portfolio Project** — an interactive tool that estimates a FICO-style credit score from key financial inputs, explains the contributing factors, and generates a personalized improvement roadmap.
 
@@ -6,13 +6,8 @@
 
 ---
 
-## 🚀 Live Demo
 
-👉 **[Launch on Streamlit Cloud](https://your-app-name.streamlit.app)**
-
----
-
-## 📌 About This Project
+##  About This Project
 
 This simulator demonstrates practical credit risk concepts used by analysts at banks, credit bureaus, and fintech firms. It implements the **standard FICO scoring factor weights** to estimate a score from 300–850 and surface improvement recommendations.
 
@@ -35,7 +30,7 @@ This simulator demonstrates practical credit risk concepts used by analysts at b
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Tool | Purpose |
 |---|---|
@@ -46,7 +41,7 @@ This simulator demonstrates practical credit risk concepts used by analysts at b
 
 ---
 
-## 💻 Run Locally
+## Run Locally
 
 ```bash
 # 1. Clone the repo
@@ -69,7 +64,7 @@ The app opens at `http://localhost:8501`.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 scoreiq-credit-simulator/
@@ -83,7 +78,7 @@ scoreiq-credit-simulator/
 
 ---
 
-## 📐 Scoring Methodology
+## Scoring Methodology
 
 A composite score (0–100) is calculated using the FICO weights above, then linearly mapped to the 300–850 range:
 
@@ -96,7 +91,7 @@ An **income-capacity modifier** (0.65–1.00) reflects the indirect influence of
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 This is an **educational tool** built for portfolio demonstration purposes. It does not access credit bureau data and cannot replicate the exact proprietary FICO® algorithm. For your actual credit score, visit [AnnualCreditReport.com](https://www.annualcreditreport.com). FICO® is a registered trademark of Fair Isaac Corporation.
 
@@ -104,5 +99,4 @@ This is an **educational tool** built for portfolio demonstration purposes. It d
 
 ## 👤 Author
 
-**Kevin Kamau** — Product Launch Manager & Credit Analyst  
-[LinkedIn](https://linkedin.com/in/YOUR_PROFILE) · [GitHub](https://github.com/YOUR_USERNAME)
+**Eliana Kariuki** — Credit Risk Analyst  
